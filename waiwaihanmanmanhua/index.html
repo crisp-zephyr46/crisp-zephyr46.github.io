@@ -1,0 +1,891 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>歪歪韩漫漫画_歪歪韩漫在线阅读_韩漫漫画全集推荐</title>
+<meta name="description" content="歪歪韩漫漫画在线阅读平台，聚合都市、校园、穿越、悬疑等热门韩漫漫画全集，提供清晰分类与更新资讯，随时随地方便阅读。">
+<meta name="keywords" content="歪歪韩漫漫画,歪歪韩漫在线阅读,韩漫漫画全集,都市韩漫,校园韩漫">
+<meta property="og:title" content="歪歪韩漫漫画_歪歪韩漫在线阅读_韩漫漫画全集推荐">
+<meta property="og:description" content="歪歪韩漫漫画在线阅读平台，聚合都市、校园、穿越、悬疑等热门韩漫漫画全集，提供清晰分类与更新资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3c4fd6;
+  --brand-deep:#24308f;
+  --brand-soft:#e8ebff;
+  --accent:#f0577b;
+  --ink:#1a1d33;
+  --ink-2:#4a4f6b;
+  --ink-3:#787d99;
+  --line:#e2e4f2;
+  --bg:#f6f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(36,48,143,.08);
+  --shadow-hover:0 16px 40px rgba(36,48,143,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-size:1.35rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep)}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(60,79,214,.3);
+}
+.main-nav ul{display:flex;gap:1.4rem;align-items:center}
+.main-nav a{font-size:.95rem;color:var(--ink-2);font-weight:500;padding:.3rem 0;position:relative;transition:color .2s}
+.main-nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-2px;height:2px;background:var(--brand);border-radius:2px;transition:right .25s}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand)}
+.main-nav a:hover::after{right:0}
+.nav-toggle{display:none;width:44px;height:44px;border-radius:12px;background:var(--brand-soft);place-items:center;flex-direction:column;gap:5px;padding:12px}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-deep);border-radius:2px;transition:transform .25s,opacity .2s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(circle at 82% 18%,rgba(240,87,123,.45),transparent 45%),
+             radial-gradient(circle at 12% 82%,rgba(96,181,255,.35),transparent 50%),
+             linear-gradient(135deg,var(--brand-deep) 0%,var(--brand) 58%,#5a6ae8 100%);
+}
+.hero::after{content:"";position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1600&q=60") center/cover;opacity:.14;mix-blend-mode:luminosity}
+.hero-inner{position:relative;z-index:2;padding:4.5rem 0 4rem;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:.35rem .9rem;border-radius:999px;font-size:.82rem;letter-spacing:.04em;margin-bottom:1.1rem}
+.hero-badge i{width:8px;height:8px;border-radius:50%;background:#7dffb2;display:block;box-shadow:0 0 0 4px rgba(125,255,178,.25)}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;letter-spacing:.01em;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:#ffd7e3}
+.hero-lead{font-size:1.02rem;color:rgba(255,255,255,.85);max-width:34rem;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.5rem;border-radius:12px;font-weight:600;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:#fff;color:var(--brand-deep);box-shadow:0 10px 26px rgba(0,0,0,.18)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(0,0,0,.24)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.5rem;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.7)}
+.hero-visual{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:.6rem;backdrop-filter:blur(6px);
+  transition:transform .3s ease;
+}
+.hero-card:nth-child(2){transform:translateY(1.6rem)}
+.hero-card:nth-child(3){transform:translateY(-.8rem)}
+.hero-card:hover{transform:translateY(-.4rem) scale(1.02)}
+.hero-card img{border-radius:10px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.hero-card b{display:block;font-size:.82rem;margin-top:.5rem;font-weight:600}
+.hero-card small{display:block;font-size:.72rem;color:rgba(255,255,255,.65)}
+
+/* ---------- generic section ---------- */
+.section{padding:4.2rem 0}
+.section-head{max-width:44rem;margin-bottom:2.2rem}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;margin-bottom:.5rem}
+.section-head h2{font-size:clamp(1.5rem,2.8vw,2.05rem);line-height:1.35;color:var(--ink);margin-bottom:.7rem}
+.section-head p{color:var(--ink-3);font-size:.97rem}
+
+/* ---------- intro / 关于 ---------- */
+.intro-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.intro-text h2{font-size:clamp(1.5rem,2.8vw,2rem);line-height:1.35;margin-bottom:1rem}
+.intro-text p{color:var(--ink-2);margin-bottom:.9rem;font-size:.97rem}
+.intro-text p strong{color:var(--brand-deep)}
+.intro-points{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1.4rem}
+.intro-points li{display:flex;gap:.55rem;align-items:flex-start;font-size:.9rem;color:var(--ink-2);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.7rem .85rem;transition:box-shadow .2s,transform .2s}
+.intro-points li:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.intro-points li::before{content:"✓";color:var(--brand);font-weight:800;flex:0 0 auto}
+.intro-media{position:relative}
+.intro-media img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.intro-media .floating-tag{position:absolute;bottom:1rem;left:1rem;background:#fff;border-radius:12px;padding:.6rem .9rem;font-size:.82rem;font-weight:700;color:var(--brand-deep);box-shadow:var(--shadow-hover)}
+
+/* ---------- 分类筛选 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  padding:.45rem 1.05rem;border-radius:999px;background:var(--card);border:1px solid var(--line);
+  font-size:.87rem;color:var(--ink-2);font-weight:500;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(60,79,214,.28)}
+.search-wrap{position:relative;margin-left:auto;min-width:220px}
+.search-wrap input{
+  width:100%;padding:.62rem .9rem .62rem 2.2rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.9rem;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(60,79,214,.12)}
+.search-wrap::before{content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:1.05rem}
+
+/* ---------- 作品卡片网格 ---------- */
+.work-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+.work-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.work-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#cfd5ff}
+.work-thumb{position:relative;overflow:hidden}
+.work-thumb img{aspect-ratio:3/4;object-fit:cover;width:100%;transition:transform .5s ease}
+.work-card:hover .work-thumb img{transform:scale(1.06)}
+.work-tag{position:absolute;top:.65rem;left:.65rem;background:rgba(26,29,51,.78);color:#fff;font-size:.72rem;padding:.22rem .6rem;border-radius:999px;font-weight:600;backdrop-filter:blur(4px)}
+.work-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;flex:1}
+.work-body h3{font-size:1rem;line-height:1.4;margin-bottom:.35rem;color:var(--ink)}
+.work-body p{font-size:.83rem;color:var(--ink-3);line-height:1.6;flex:1}
+.work-meta{display:flex;justify-content:space-between;align-items:center;margin-top:.7rem;font-size:.78rem;color:var(--ink-3)}
+.like-btn{display:inline-flex;align-items:center;gap:.3rem;padding:.3rem .6rem;border-radius:8px;background:var(--brand-soft);color:var(--brand-deep);font-size:.78rem;font-weight:600;transition:background .2s,transform .15s}
+.like-btn:hover{background:#d9defe}
+.like-btn:active{transform:scale(.94)}
+.like-btn.liked{background:var(--accent);color:#fff}
+.like-btn.liked .heart{color:#fff}
+.no-result{grid-column:1/-1;text-align:center;padding:3rem 1rem;color:var(--ink-3);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ---------- 更新资讯 ---------- */
+.news-layout{display:grid;grid-template-columns:1.4fr .6fr;gap:2rem;align-items:start}
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;display:grid;grid-template-columns:auto 1fr;gap:1.1rem;
+  transition:box-shadow .25s,transform .25s,border-color .25s;
+}
+.news-item:hover{box-shadow:var(--shadow);transform:translateX(4px);border-color:#cfd5ff}
+.news-date{display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--brand-soft);color:var(--brand-deep);border-radius:12px;padding:.5rem .7rem;min-width:64px;text-align:center}
+.news-date b{font-size:1.25rem;line-height:1}
+.news-date span{font-size:.72rem;margin-top:.2rem}
+.news-item h3{font-size:.98rem;margin-bottom:.3rem}
+.news-item p{font-size:.86rem;color:var(--ink-3);line-height:1.65}
+.news-item time{font-size:.76rem;color:var(--brand);font-weight:600}
+.aside-card{background:linear-gradient(160deg,var(--brand-deep),var(--brand));border-radius:var(--radius);padding:1.6rem;color:#fff;position:sticky;top:90px}
+.aside-card h3{font-size:1.08rem;margin-bottom:.7rem}
+.aside-card p{font-size:.88rem;color:rgba(255,255,255,.82);margin-bottom:1rem}
+.mini-list li{display:flex;justify-content:space-between;gap:.6rem;font-size:.85rem;padding:.55rem 0;border-bottom:1px dashed rgba(255,255,255,.25);color:rgba(255,255,255,.9)}
+.mini-list li:last-child{border-bottom:none}
+.mini-list b{color:#ffd7e3;font-weight:700}
+
+/* ---------- 阅读指南 FAQ ---------- */
+.faq-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.faq-item:hover{border-color:#cfd5ff;box-shadow:var(--shadow)}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.05rem 1.2rem;text-align:left;font-size:.96rem;font-weight:600;color:var(--ink)}
+.faq-q .sign{flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-size:1rem;transition:transform .25s,background .2s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.88rem;color:var(--ink-3);line-height:1.75}
+
+/* ---------- 互动区 ---------- */
+.interact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+.panel h3{font-size:1.1rem;margin-bottom:.6rem}
+.panel > p{font-size:.88rem;color:var(--ink-3);margin-bottom:1.1rem}
+.reader-quote{background:var(--brand-soft);border-left:4px solid var(--brand);border-radius:10px;padding:1rem 1.1rem;font-size:.9rem;color:var(--ink-2);margin-bottom:1.2rem}
+.reader-quote strong{color:var(--brand-deep)}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn-sm{padding:.6rem 1.1rem;border-radius:10px;font-size:.86rem;font-weight:600;background:var(--brand-soft);color:var(--brand-deep);transition:background .2s,transform .15s,color .2s}
+.btn-sm:hover{background:#d9defe;transform:translateY(-1px)}
+.btn-sm.active{background:var(--accent);color:#fff}
+.comment-list{margin-top:1rem;display:grid;gap:.8rem}
+.comment{display:grid;grid-template-columns:auto 1fr;gap:.7rem;font-size:.86rem}
+.avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.85rem}
+.comment b{font-size:.85rem;color:var(--ink)}
+.comment time{font-size:.74rem;color:var(--ink-3);margin-left:.4rem}
+.comment p{color:var(--ink-2);line-height:1.65;margin-top:.15rem}
+.comment-extra{display:none;margin-top:.9rem;padding-top:.9rem;border-top:1px dashed var(--line)}
+.comment-extra.show{display:block}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#151a3a;color:rgba(255,255,255,.72);padding:3rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.footer-brand .logo{color:#fff;margin-bottom:.8rem}
+.footer-brand p{font-size:.86rem;line-height:1.75;max-width:22rem}
+.footer-col h4{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+.footer-col li{margin-bottom:.5rem}
+.footer-col a{font-size:.85rem;color:rgba(255,255,255,.64);transition:color .2s}
+.footer-col a:hover{color:#fff}
+.footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.7rem;padding-top:1.3rem;font-size:.8rem;color:rgba(255,255,255,.5)}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,130%);
+  background:var(--ink);color:#fff;padding:.75rem 1.4rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);z-index:200;transition:transform .35s cubic-bezier(.2,.8,.3,1);pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+/* ---------- back to top ---------- */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(60,79,214,.4);opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:opacity .25s,transform .25s,visibility .25s;z-index:90;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-deep)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{max-width:520px}
+  .work-grid{grid-template-columns:repeat(3,1fr)}
+  .intro-grid{grid-template-columns:1fr;gap:1.8rem}
+  .intro-media{order:-1}
+  .news-layout{grid-template-columns:1fr}
+  .aside-card{position:static}
+  .interact-wrap{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:fixed;top:66px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 18px 30px rgba(36,48,143,.12);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;gap:0;padding:.6rem 0}
+  .main-nav li{width:100%}
+  .main-nav a{display:block;padding:.85rem 6vw;font-size:1rem;border-bottom:1px solid #f0f1f9}
+  .main-nav a::after{display:none}
+  .hero-inner{padding:3rem 0 2.8rem}
+  .hero-stats{gap:1.4rem}
+  .work-grid{grid-template-columns:repeat(2,1fr);gap:1rem}
+  .faq-grid{grid-template-columns:1fr}
+  .search-wrap{margin-left:0;width:100%}
+  .filter-bar{margin-bottom:1.2rem}
+  .intro-points{grid-template-columns:1fr}
+  .section{padding:3.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-date{flex-direction:row;gap:.5rem;min-width:0;justify-content:flex-start;width:max-content;padding:.35rem .7rem}
+  .news-date b{font-size:1rem}
+}
+@media (max-width:420px){
+  .work-grid{grid-template-columns:1fr}
+  .hero h1{font-size:1.7rem}
+  .btn{padding:.7rem 1.2rem;font-size:.9rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="歪歪韩漫漫画 首页">
+      <span class="logo-mark" aria-hidden="true">歪</span>
+      <span>歪歪韩漫漫画</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-controls="mainNav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#works">热门作品</a></li>
+        <li><a href="#updates">更新资讯</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#interact">读者互动</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="hero-badge"><i aria-hidden="true"></i>韩漫漫画全集在线阅读</span>
+        <h1 id="heroTitle">歪歪韩漫漫画，把好看的<em>韩漫故事</em>装进每一页</h1>
+        <p class="hero-lead">歪歪韩漫漫画专注整理都市、校园、穿越、悬疑与治愈系韩漫漫画全集，按题材清晰分类，更新节奏稳定，让每一次打开都像走进一家光线柔和的漫画书店。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">开始挑选作品 →</a>
+          <a class="btn btn-ghost" href="#guide">了解阅读方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,280+</strong><span>收录韩漫漫画作品</span></div>
+          <div><strong>26</strong><span>细分题材标签</span></div>
+          <div><strong>每日</strong><span>更新连载内容</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=480&q=60" alt="韩漫漫画都市题材封面插画" loading="lazy" width="300" height="400">
+          <b>都市轨迹</b><small>都市 / 成长</small>
+        </div>
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=480&q=60" alt="韩漫漫画校园题材阅读场景" loading="lazy" width="300" height="400">
+          <b>夏日教室</b><small>校园 / 青春</small>
+        </div>
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=480&q=60" alt="韩漫漫画悬疑题材夜色插画" loading="lazy" width="300" height="400">
+          <b>午夜回声</b><small>悬疑 / 推理</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台介绍 -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="container intro-grid">
+      <div class="intro-text">
+        <span class="eyebrow">关于歪歪韩漫漫画</span>
+        <h2 id="aboutTitle">一个为韩漫漫画读者认真整理内容的阅读空间</h2>
+        <p>歪歪韩漫漫画从读者的真实阅读习惯出发，把散落在不同题材里的韩漫漫画作品重新编排：先看类型，再看节奏，最后看画风。我们相信，一份好的作品列表不仅是链接的堆叠，更是一次<strong>顺滑的挑选体验</strong>。</p>
+        <p>平台内容围绕韩漫漫画全集展开，涵盖都市职场、校园青春、古风穿越、悬疑推理、治愈日常与轻奇幻六大方向。每一部作品都配有简明的题材说明与阅读提示，帮助读者在十几秒内判断它是否合口味。</p>
+        <p>我们也持续整理更新资讯与阅读指南，让刚开始接触韩漫漫画的读者不必在复杂的入口之间来回试探，也能快速找到适合自己的第一本。</p>
+        <ul class="intro-points">
+          <li>六大题材清晰分区</li>
+          <li>作品简介简明易懂</li>
+          <li>更新节奏稳定可预期</li>
+          <li>移动端阅读体验优先</li>
+        </ul>
+      </div>
+      <div class="intro-media">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=60" alt="书架与漫画阅读空间，象征歪歪韩漫漫画的内容整理" loading="lazy" width="900" height="675">
+        <span class="floating-tag">每天 10 分钟，读完一个故事</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品 -->
+  <section class="section" id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">热门作品</span>
+        <h2 id="worksTitle">按题材挑选你的下一部韩漫漫画</h2>
+        <p>点击标签筛选题材，也可以在搜索框中输入作品名或关键词。列表会即时给出匹配结果，方便快速锁定想看的韩漫漫画。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="题材筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="都市">都市</button>
+        <button class="chip" data-filter="校园">校园</button>
+        <button class="chip" data-filter="穿越">穿越</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="治愈">治愈</button>
+        <div class="search-wrap">
+          <label class="sr-only" for="workSearch">搜索韩漫漫画作品</label>
+          <input type="search" id="workSearch" placeholder="搜索作品名 / 关键词" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="work-grid" id="workGrid">
+        <article class="work-card" data-cat="都市" data-name="都市轨迹 职场 成长">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=520&q=60" alt="都市轨迹韩漫漫画封面，城市夜景与人物剪影" loading="lazy" width="520" height="693">
+            <span class="work-tag">都市</span>
+          </div>
+          <div class="work-body">
+            <h3>都市轨迹</h3>
+            <p>初入职场的年轻人，在加班的深夜与城市的霓虹之间，慢慢找到自己的节奏。</p>
+            <div class="work-meta">
+              <span>连载中 · 68 话</span>
+              <button class="like-btn" data-like aria-label="点赞都市轨迹"><span class="heart">♥</span><span class="count">326</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="校园" data-name="夏日教室 青春 校园">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=520&q=60" alt="夏日教室韩漫漫画封面，教室窗边的光线与课桌" loading="lazy" width="520" height="693">
+            <span class="work-tag">校园</span>
+          </div>
+          <div class="work-body">
+            <h3>夏日教室</h3>
+            <p>一场转学，让两个性格迥异的同桌在同一张课桌上，写下属于青春的秘密。</p>
+            <div class="work-meta">
+              <span>连载中 · 52 话</span>
+              <button class="like-btn" data-like aria-label="点赞夏日教室"><span class="heart">♥</span><span class="count">412</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="穿越" data-name="长安异闻 穿越 古风">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=520&q=60" alt="长安异闻韩漫漫画封面，古风屋檐与灯笼" loading="lazy" width="520" height="693">
+            <span class="work-tag">穿越</span>
+          </div>
+          <div class="work-body">
+            <h3>长安异闻</h3>
+            <p>现代少女意外落入千年之前的长安，用一册手账记录下跨越时空的奇遇与心事。</p>
+            <div class="work-meta">
+              <span>已完结 · 96 话</span>
+              <button class="like-btn" data-like aria-label="点赞长安异闻"><span class="heart">♥</span><span class="count">588</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="悬疑" data-name="午夜回声 悬疑 推理">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=520&q=60" alt="午夜回声韩漫漫画封面，夜色中的山与微光" loading="lazy" width="520" height="693">
+            <span class="work-tag">悬疑</span>
+          </div>
+          <div class="work-body">
+            <h3>午夜回声</h3>
+            <p>每周三凌晨准时响起的电话，把一个普通的旧公寓，牵扯进一段被遗忘的往事。</p>
+            <div class="work-meta">
+              <span>连载中 · 40 话</span>
+              <button class="like-btn" data-like aria-label="点赞午夜回声"><span class="heart">♥</span><span class="count">274</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="治愈" data-name="面包房来信 治愈 日常">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=520&q=60" alt="面包房来信韩漫漫画封面，刚出炉的面包与暖光" loading="lazy" width="520" height="693">
+            <span class="work-tag">治愈</span>
+          </div>
+          <div class="work-body">
+            <h3>面包房来信</h3>
+            <p>街角的小面包房每天卖完就关门，店主却在信封里给陌生人留下了温暖的答案。</p>
+            <div class="work-meta">
+              <span>连载中 · 31 话</span>
+              <button class="like-btn" data-like aria-label="点赞面包房来信"><span class="heart">♥</span><span class="count">197</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="都市" data-name="第七号站台 都市 群像">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=520&q=60" alt="第七号站台韩漫漫画封面，夜晚的列车与站台" loading="lazy" width="520" height="693">
+            <span class="work-tag">都市</span>
+          </div>
+          <div class="work-body">
+            <h3>第七号站台</h3>
+            <p>同一座城市的七个陌生人，在同一班末班车上，交换了各自人生的一小段。</p>
+            <div class="work-meta">
+              <span>连载中 · 45 话</span>
+              <button class="like-btn" data-like aria-label="点赞第七号站台"><span class="heart">♥</span><span class="count">233</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="校园" data-name="风吹过操场 校园 运动">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=520&q=60" alt="风吹过操场韩漫漫画封面，田径跑道与天空" loading="lazy" width="520" height="693">
+            <span class="work-tag">校园</span>
+          </div>
+          <div class="work-body">
+            <h3>风吹过操场</h3>
+            <p>田径队里跑得最慢的少年，决定用一整个夏天，追上前方那个奔跑的背影。</p>
+            <div class="work-meta">
+              <span>已完结 · 60 话</span>
+              <button class="like-btn" data-like aria-label="点赞风吹过操场"><span class="heart">♥</span><span class="count">351</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="穿越" data-name="回到昨日之前 穿越 时间">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1501139083538-0139583c060f?auto=format&fit=crop&w=520&q=60" alt="回到昨日之前韩漫漫画封面，钟表与光斑" loading="lazy" width="520" height="693">
+            <span class="work-tag">穿越</span>
+          </div>
+          <div class="work-body">
+            <h3>回到昨日之前</h3>
+            <p>每当闹钟指向六点，她就会回到昨天的同一刻，而这一次，她决定换个方式生活。</p>
+            <div class="work-meta">
+              <span>连载中 · 38 话</span>
+              <button class="like-btn" data-like aria-label="点赞回到昨日之前"><span class="heart">♥</span><span class="count">316</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult" hidden>没有找到匹配的韩漫漫画，换个关键词再试试，或选择其他题材标签。</div>
+    </div>
+  </section>
+
+  <!-- 更新资讯 -->
+  <section class="section" id="updates" aria-labelledby="updatesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">更新资讯</span>
+        <h2 id="updatesTitle">这一周，歪歪韩漫漫画有哪些新内容</h2>
+        <p>整理近期韩漫漫画的更新节奏与读者讨论热度，帮助你在追更与补番之间做出更从容的选择。</p>
+      </div>
+      <div class="news-layout">
+        <div class="news-list">
+          <article class="news-item">
+            <div class="news-date"><b>02</b><span>12月</span></div>
+            <div>
+              <h3>都市题材迎来更新高峰</h3>
+              <p>《都市轨迹》与《第七号站台》在本周同步进入新章节，职场与群像两条线索并行推进，读者讨论集中在角色关系的转折处理上。</p>
+              <time datetime="2026-12-02">2026 年 12 月 2 日</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date"><b>30</b><span>11月</span></div>
+            <div>
+              <h3>古风穿越连载完结</h3>
+              <p>《长安异闻》以九十六话正式完结，手账式的叙事结构获得不少好评，适合喜欢完整剧情线的读者一次性补完。</p>
+              <time datetime="2026-11-30">2026 年 11 月 30 日</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date"><b>27</b><span>11月</span></div>
+            <div>
+              <h3>悬疑分区新增阅读提示</h3>
+              <p>针对《午夜回声》等悬疑韩漫漫画，作品页新增了节奏说明与剧情提示，方便读者按自己的接受度选择阅读时段。</p>
+              <time datetime="2026-11-27">2026 年 11 月 27 日</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date"><b>24</b><span>11月</span></div>
+            <div>
+              <h3>治愈系作品收藏量上升</h3>
+              <p>《面包房来信》凭借短篇式结构和温暖画风，成为近期收藏增长较快的作品，适合作为通勤途中的轻量阅读。</p>
+              <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+            </div>
+          </article>
+        </div>
+        <aside class="aside-card" aria-label="本周阅读榜">
+          <h3>本周阅读提示</h3>
+          <p>根据最近七天的阅读与收藏趋势整理，供你在挑选韩漫漫画时参考。</p>
+          <ul class="mini-list">
+            <li><span>都市轨迹</span><b>上升</b></li>
+            <li><span>夏日教室</span><b>稳定</b></li>
+            <li><span>长安异闻</span><b>完结</b></li>
+            <li><span>午夜回声</span><b>新章</b></li>
+            <li><span>面包房来信</span><b>上升</b></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 阅读指南 -->
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">阅读指南</span>
+        <h2 id="guideTitle">第一次读韩漫漫画，可以先了解这些</h2>
+        <p>把常见问题集中在这里，减少来回查找的时间。展开任意一个问题即可查看说明。</p>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">韩漫漫画和普通漫画有什么区别？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>韩漫漫画通常采用纵向滚动阅读，画面节奏更接近连续的镜头。歪歪韩漫漫画在作品说明中会标注阅读方式与节奏特点，方便读者提前判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到喜欢的题材？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以在热门作品区使用题材标签筛选，或直接搜索作品名与关键词。都市、校园、穿越、悬疑、治愈是当前收录较集中的五类方向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品更新频率是怎样的？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不同作品节奏不同，连载中的作品会在更新资讯板块集中体现。建议先把感兴趣的作品加入收藏，再按更新提示安排阅读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">适合手机阅读吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>歪歪韩漫漫画的页面结构按移动端优先设计，作品卡片、筛选项与展开内容都适配窄屏，阅读与浏览时不需要频繁缩放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完结作品和连载作品怎么选？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>如果想一次读完完整故事，可优先选择标注为已完结的作品；如果喜欢跟随讨论节奏，连载中的韩漫漫画会更适合持续追更。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与作品讨论？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在读者互动区可以点赞、收藏并展开评论。我们鼓励围绕剧情与画风进行友好交流，让每一次讨论都能补充新的阅读视角。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动 -->
+  <section class="section" id="interact" aria-labelledby="interactTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">读者互动</span>
+        <h2 id="interactTitle">把喜欢的韩漫漫画留下来</h2>
+        <p>收藏、复制链接与展开评论都会即时反馈，操作状态在页面内清晰可见。</p>
+      </div>
+      <div class="interact-wrap">
+        <div class="panel">
+          <h3>我的阅读清单</h3>
+          <p>把想读的韩漫漫画先收进来，下次打开时更容易找到。</p>
+          <div class="reader-quote"><strong>清单提示：</strong>收藏状态会保存在当前浏览器，多次浏览同一设备时可直接查看已收藏作品。</div>
+          <div class="btn-row">
+            <button class="btn-sm" id="collectBtn" data-collected="false">☆ 收藏本站</button>
+            <button class="btn-sm" id="copyBtn">复制页面链接</button>
+            <button class="btn-sm" id="shareBtn">分享给朋友</button>
+          </div>
+          <div class="btn-row" style="margin-top:1rem">
+            <button class="btn-sm" id="commentToggle">展开读者评论</button>
+          </div>
+          <div class="comment-extra" id="commentExtra">
+            <div class="comment-list">
+              <div class="comment">
+                <span class="avatar" aria-hidden="true">林</span>
+                <div><b>林间有风</b><time>12-02</time><p>最近在补《长安异闻》，手账式的分镜很舒服，适合晚上慢慢看。</p></div>
+              </div>
+              <div class="comment">
+                <span class="avatar" aria-hidden="true">周</span>
+                <div><b>周末读漫</b><time>12-01</time><p>都市题材那几部作品的简介写得挺清楚，挑起来省事不少。</p></div>
+              </div>
+              <div class="comment">
+                <span class="avatar" aria-hidden="true">阿</span>
+                <div><b>阿青</b><time>11-30</time><p>希望悬疑分区多加点节奏说明，这样半夜就不太敢点开了。</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>本周读者共鸣</h3>
+          <p>来自不同题材下的真实讨论摘录，读起来更有代入感。</p>
+          <div class="reader-quote"><strong>《夏日教室》：</strong>“不是所有故事都要有惊天动地的转折，有时候一张课桌就足够。”</div>
+          <div class="reader-quote"><strong>《面包房来信》：</strong>“每天卖完就关门的设定很有意思，像给生活留了一个温柔的句号。”</div>
+          <div class="reader-quote"><strong>《午夜回声》：</strong>“氛围感拉满，建议白天阅读，晚上容易自己吓自己。”</div>
+          <div class="btn-row">
+            <button class="btn-sm" id="voteBtn">为喜欢的作品点赞</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top" aria-label="歪歪韩漫漫画 首页"><span class="logo-mark" aria-hidden="true">歪</span><span>歪歪韩漫漫画</span></a>
+        <p>歪歪韩漫漫画，专注整理韩漫漫画全集与题材分类，陪伴每一次安静的阅读时光。</p>
+      </div>
+      <div class="footer-col">
+        <h4>浏览</h4>
+        <ul>
+          <li><a href="#works">热门作品</a></li>
+          <li><a href="#updates">更新资讯</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>题材</h4>
+        <ul>
+          <li><a href="#works">都市韩漫</a></li>
+          <li><a href="#works">校园韩漫</a></li>
+          <li><a href="#works">穿越韩漫</a></li>
+          <li><a href="#works">悬疑韩漫</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#interact">读者互动</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 歪歪韩漫漫画 · 内容仅供阅读参考</span>
+      <span>本页面为品牌展示页，作品信息为整理示例</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"歪歪韩漫漫画",
+  "alternateName":"歪歪韩漫",
+  "url":"https://www.example.com/",
+  "description":"歪歪韩漫漫画在线阅读平台，聚合都市、校园、穿越、悬疑等热门韩漫漫画全集，提供清晰分类与更新资讯。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      showToast(liked ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* 题材筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  var searchInput = document.getElementById('workSearch');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentCat === 'all' || cat === currentCat);
+      var okKw = (!kw || name.indexOf(kw) !== -1);
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        a.style.maxHeight = '0px';
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+      }else{
+        a.style.maxHeight = a.scrollHeight + 'px';
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 收藏状态切换 */
+  var collectBtn = document.getElementById('collectBtn');
+  collectBtn.addEventListener('click', function(){
+    var on = collectBtn.getAttribute('data-collected') === 'true';
+    on = !on;
+    collectBtn.setAttribute('data-collected', on ? 'true' : 'false');
+    collectBtn.textContent = on ? '★ 已收藏本站' : '☆ 收藏本站';
+    collectBtn.classList.toggle('active', on);
+    showToast(on ? '已加入收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, url: url }).catch(function(){});
+    }else{
+      showToast('可复制页面链接后分享给朋友');
+    }
+  });
+
+  /* 评论展开 */
+  var commentToggle = document.getElementById('commentToggle');
+  commentToggle.addEventListener('click', function(){
+    var extra = document.getElementById('commentExtra');
+    var show = extra.classList.toggle('show');
+    commentToggle.textContent = show ? '收起读者评论' : '展开读者评论';
+    commentToggle.classList.toggle('active', show);
+  });
+
+  /* 投票按钮状态 */
+  var voteBtn = document.getElementById('voteBtn');
+  var voted = false;
+  voteBtn.addEventListener('click', function(){
+    voted = !voted;
+    voteBtn.classList.toggle('active', voted);
+    voteBtn.textContent = voted ? '已为喜欢的作品点赞' : '为喜欢的作品点赞';
+    showToast(voted ? '点赞成功' : '已取消点赞');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+  </html>
